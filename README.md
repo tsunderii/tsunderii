@@ -8,9 +8,9 @@ computer science + statistics @ uc santa cruz
 
 <br>
 
-i like making things somewhere between technology, design, and human behavior — usually experimenting with ai, building tools, or figuring out how things could work a little differently.
+exploring the intersection of people, data, and technology through research, design, and development.
 
-↳ <b>interests:</b> ml, ai, hci, product development (more to come!)</sub>
+↳ <b>interests:</b> ml, ai, hci, product development, data science (more to come!)</sub>
 
 ---
 
@@ -67,4 +67,4 @@ figma · framer · git · github · canva
 
 ### 03 / elsewhere ☁️ 
 
-[website](https://txti.illumin.us/jamuchan) / [linkedin](https://www.linkedin.com/in/jasminchann/) / [email](mailto:jamuchan@ucsc.edu)
+[website](https://tsunderii.github.io/blueprint_intro/) / [linkedin](https://www.linkedin.com/in/jasminchann/) / [email](mailto:jamuchan@ucsc.edu)
