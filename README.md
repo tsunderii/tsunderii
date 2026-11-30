@@ -6,9 +6,9 @@ computer science + statistics @ uc santa cruz
 
 ↳ <b>interests:</b> ml, ai, hci, product development, data science (more to come!)</sub>
 </div>
----
 
-### 01 / lately 🎐 ⊹ ࣪ ˖
+
+### 01 / lately i've been.. 🎐 ⊹ ࣪ ˖
 
 ↗ building interactive web experiences to make research more accessible
 
