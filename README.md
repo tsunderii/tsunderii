@@ -4,14 +4,8 @@
 # hi! i'm jasmin! 🎋
 computer science + statistics @ uc santa cruz
 
-</div>
-
-<br>
-
-exploring the intersection of people, data, and technology through research, design, and development.
-
 ↳ <b>interests:</b> ml, ai, hci, product development, data science (more to come!)</sub>
-
+</div>
 ---
 
 ### 01 / lately 🎐 ⊹ ࣪ ˖
