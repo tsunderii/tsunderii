@@ -1,7 +1,7 @@
 
 # hi, i'm jasmin! 🎋
 
-I'm a second-year computer science and statistics student @ uc santa cruz! my interests lie at the intersection of people, data, and technology. specifically, applied machine learning, human-computer interaction, and data science
+I'm a second-year computer science and statistics student @ uc santa cruz! my interests lie at the intersection of people, data, and technology. specifically -- applied machine learning, human-computer interaction, & data science
 
 
 [portfolio](https://tsunderii.github.io/blueprint_intro/) · [linkedin](https://www.linkedin.com/in/jasminchann/) · [email](mailto:jamuchan@ucsc.edu)
@@ -17,7 +17,7 @@ I'm a second-year computer science and statistics student @ uc santa cruz! my in
 
 ---
 
-### tools
+### tools ⚙️
 
 | | |
 | --- | --- |
